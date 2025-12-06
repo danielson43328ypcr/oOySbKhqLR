@@ -1,0 +1,9 @@
+```python
+import random
+
+responses = ["Yes", "No", "Maybe", "Try again later", "Cannot predict now"]
+question = input("What do you want to know? ")
+
+response = random.choice(responses)
+print(response)
+```
